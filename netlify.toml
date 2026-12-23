@@ -37,6 +37,11 @@
   to = "/about.html"
   status = 200
 
+[[redirects]]
+  from = "/terms"
+  to = "/terms.html"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]
@@ -52,4 +57,4 @@
     Cache-Control = "public, max-age=3600"
 
 [build.environment]
-  NODE_VERSION = "18"
+  NODE_VERSION = "22"
