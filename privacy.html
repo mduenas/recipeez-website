@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Recipeez</title>
-    <meta name="description" content="Recipeez privacy policy - Your recipes belong to you. Anonymous authentication, no personal data collection, complete data ownership.">
+    <meta name="description" content="Recipeez privacy policy - Learn what data Recipeez collects, how Firebase services are used, recipe and photo visibility, optional account linking, and how to request deletion.">
     
     <!-- Open Graph -->
     <meta property="og:title" content="Privacy Policy - Recipeez">
-    <meta property="og:description" content="Learn how Recipeez protects your privacy with anonymous authentication and complete data ownership">
+    <meta property="og:description" content="Learn how Recipeez handles recipes, photos, optional account linking, Firebase services, diagnostics, and your data rights.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://recipeez.app/privacy">
     
@@ -122,7 +122,7 @@
         <section class="hero">
             <div class="container">
                 <h1>Privacy Policy</h1>
-                <p>Your recipes belong to you. Learn how we protect your privacy and data.</p>
+                <p>Your recipes belong to you. Learn how Recipeez collects, uses, stores, and shares data.</p>
             </div>
         </section>
 
@@ -131,217 +131,154 @@
             <div class="container">
                 <div class="privacy-content">
                     <div class="privacy-summary">
-                        <h2 style="margin-top: 0; border: none; padding: 0;">Our Privacy Promise</h2>
-                        <p><strong>Your recipes are yours.</strong> We use anonymous authentication, don't collect personal data, and you maintain complete ownership of your recipes and photos. Simple as that.</p>
-                        <p><em>Effective Date: January 1, 2025 | Last Updated: January 1, 2025</em></p>
+                        <h2 style="margin-top: 0; border: none; padding: 0;">Summary</h2>
+                        <p><strong>Your recipes remain yours.</strong> You can start using Recipeez with an anonymous account without providing your name or email address. If you choose to link a Google or Apple account (Apple sign-in is available on iOS only), Firebase Authentication receives account details such as your email address and display name. We never sell your personal information or recipes, and we do not use advertising IDs on Android.</p>
+                        <p><em>Effective Date: December 24, 2026 | Last Updated: December 24, 2026</em></p>
                     </div>
 
                     <div class="key-points">
                         <div class="key-point">
                             <span class="key-point-icon">👤</span>
-                            <h4>You Own Your Data</h4>
-                            <p>All recipes and photos remain your intellectual property</p>
+                            <h4>You Own Your Content</h4>
+                            <p>All recipes and photos you add remain your intellectual property</p>
                         </div>
                         <div class="key-point">
-                            <span class="key-point-icon">🔒</span>
-                            <h4>Privacy-First Design</h4>
-                            <p>Anonymous authentication with no personal information required</p>
+                            <span class="key-point-icon">🔑</span>
+                            <h4>Anonymous Start</h4>
+                            <p>No name or email required to start; optional Google/Apple linking available</p>
                         </div>
                         <div class="key-point">
                             <span class="key-point-icon">🚫</span>
-                            <h4>Never Sold</h4>
-                            <p>We never sell your personal data or recipes to third parties</p>
+                            <h4>No Ads &amp; Never Sold</h4>
+                            <p>We do not sell your data or use Android advertising ID permissions</p>
                         </div>
                         <div class="key-point">
-                            <span class="key-point-icon">📦</span>
-                            <h4>Export Anytime</h4>
-                            <p>Your data is yours to keep, export, or delete at any time</p>
+                            <span class="key-point-icon">🗑️</span>
+                            <h4>Deletion by Request</h4>
+                            <p>Email markduenas@gmail.com to request full account and data deletion</p>
                         </div>
                     </div>
 
-                    <h2>Our Commitment to Your Privacy</h2>
-                    <p>At Recipeez, we believe your recipes, photos, and culinary creativity belong to <strong>you</strong>. This Privacy Policy explains how we collect, use, protect, and respect your personal information and recipe data when you use the Recipeez mobile application.</p>
+                    <h2>Overview</h2>
+                    <p>This Privacy Policy explains how Mark Duenas ("we," "us," or "our") collects, uses, stores, and shares information when you use the Recipeez mobile application and related services.</p>
 
                     <h2>Information We Collect</h2>
-                    
+
                     <h3>Data You Provide</h3>
                     <ul>
-                        <li><strong>Recipe Content:</strong> Recipes you create, edit, or import including ingredients, instructions, and metadata</li>
-                        <li><strong>Photos:</strong> Images you upload or capture for your recipes</li>
-                        <li><strong>Usage Data:</strong> How you interact with the app to improve your experience</li>
+                        <li><strong>Recipe Content:</strong> Recipes you create, edit, or import, including titles, ingredients, instructions, notes, collections, meal plans, grocery lists, favorites, and metadata.</li>
+                        <li><strong>Photos &amp; Camera Access:</strong> Images you capture with your camera or select from your photo library to attach to recipes or scan/import recipes (OCR). Uploaded recipe photos are stored in Firebase Cloud Storage.</li>
+                        <li><strong>Optional Account Linking Details:</strong> Recipeez starts you on a Firebase anonymous account. From the account transfer screen (accessible from the Home banner), you may optionally link a Google account, or an Apple account on iOS (Apple sign-in is unavailable on Android). Linking provides Firebase Authentication with account details from that provider, such as your email address and display name (or an Apple Hide My Email address if you choose).</li>
+                        <li><strong>Support Requests:</strong> If you email us for support, export, or deletion, we receive your email address and the contents of your message.</li>
                     </ul>
 
-                    <h3>Data We Don't Collect</h3>
+                    <h3>Automatically Collected Data &amp; App Services</h3>
+                    <p>Recipeez uses Google Firebase services and platform app stores. In current builds, Firebase Analytics and Crashlytics operate automatically without an in-app opt-out screen.</p>
                     <ul>
-                        <li><strong>No Personal Information:</strong> We don't require or collect names, email addresses, or phone numbers</li>
-                        <li><strong>No Location Tracking:</strong> We don't track your physical location</li>
-                        <li><strong>No Contact Access:</strong> We don't access your contacts or other personal apps</li>
+                        <li><strong>Firebase Authentication:</strong> Manages your anonymous user ID and any optional Google or Apple account link.</li>
+                        <li><strong>Firebase Analytics:</strong> Collects app usage events, device/OS metadata, and interaction metrics to help us understand how features are used and improve the app. On Android, we explicitly remove advertising ID permissions (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, and <code>ACCESS_ADSERVICES_ATTRIBUTION</code>).</li>
+                        <li><strong>Firebase Crashlytics:</strong> Collects crash logs, stack traces, device model, OS version, and app state to diagnose bugs.
+                            <ul>
+                                <li><em>Released builds <code>1.0.121</code> (Android) / <code>1.10 (14)</code> (iOS) and earlier:</em> These builds send your Firebase Auth user ID (UID), raw exception messages, and certain user-content strings (such as recipe, report, or collection titles and ingredients) in crash/error reports.</li>
+                                <li><em>Versions released after <code>1.0.121</code> / <code>1.10 (14)</code>:</em> These future releases stop sending your Auth UID and user-content titles/ingredients to Crashlytics, redact exception messages (recording exception type names instead), and remove collection names, error messages, and stack traces from Analytics events.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Firebase Performance Monitoring:</strong> Collects app startup, screen rendering, and network request performance metrics.</li>
+                        <li><strong>Firebase App Check:</strong> Performs device and app attestation (such as Play Integrity on Android) to help protect backend services from abuse.</li>
+                        <li><strong>Firebase Remote Config:</strong> Downloads configuration values and feature flags used to operate the app.</li>
+                        <li><strong>In-App Purchases:</strong> Subscriptions and purchases are processed by Google Play (Android) or Apple App Store (iOS). We receive purchase/subscription status metadata from the stores, not your payment card details.</li>
                     </ul>
 
-                    <h3>Automatically Collected Data</h3>
+                    <h3>Data We Do Not Collect for Advertising</h3>
                     <ul>
-                        <li><strong>Anonymous Usage Analytics:</strong> Crash reports and performance metrics to improve the app</li>
-                        <li><strong>Device Information:</strong> Basic device type and OS version for compatibility purposes</li>
+                        <li><strong>No Location Tracking:</strong> We do not collect or track your precise physical location.</li>
+                        <li><strong>No Contacts Access:</strong> We do not access your device contacts.</li>
+                        <li><strong>No Advertising Profiles:</strong> We do not display third-party ads or use Android advertising ID permissions.</li>
+                    </ul>
+
+                    <h3>Cloud AI &amp; BYOK Features</h3>
+                    <p>Cloud AI and bring-your-own-key (BYOK) AI parsing features are <strong>not enabled yet in released builds</strong> of Recipeez. When a future release enables optional cloud AI features, this policy and in-app notices will explain what data is sent before you use them.</p>
+
+                    <h3>Optional Failure Reports (Future Update)</h3>
+                    <p><strong>When available in a future app update</strong>, Recipeez may offer optional failure reports so you can help us troubleshoot failed recipe imports. These reports will be:</p>
+                    <ul>
+                        <li>Strictly <strong>opt-in per report</strong> (nothing is sent unless you choose to submit a report).</li>
+                        <li>Accompanied by an <strong>unticked-by-default</strong> option to attach the source photo, with EXIF metadata stripped before upload.</li>
+                        <li>Automatically deleted from Cloud Storage after approximately <strong>30 days</strong> (via a Storage lifecycle policy on the <code>diagnostics/</code> prefix), while the on-device local failure cache is retained for approximately <strong>7 days</strong>.</li>
                     </ul>
 
                     <h2>How We Use Your Information</h2>
-
-                    <h3>Your Recipe Data</h3>
                     <ul>
-                        <li><strong>Storage:</strong> Securely stored in Firebase Cloud Firestore with your anonymous user ID</li>
-                        <li><strong>Sync:</strong> Synchronized across your devices using your anonymous account</li>
-                        <li><strong>Processing:</strong> Used only to provide app functionality (search, display, backup)</li>
+                        <li><strong>App Functionality &amp; Sync:</strong> Store and synchronize your recipes, photos, collections, meal plans, and grocery lists across sessions and devices using Firebase.</li>
+                        <li><strong>Optional Account Recovery/Transfer:</strong> Allow you to carry your recipes across devices via transfer codes or optional Google/Apple account linking.</li>
+                        <li><strong>Subscriptions:</strong> Verify and manage premium entitlements purchased through Google Play or the Apple App Store.</li>
+                        <li><strong>Stability, Security &amp; Improvement:</strong> Diagnose crashes, monitor performance, protect backend services with App Check, and improve app features.</li>
+                        <li><strong>Support &amp; Data Requests:</strong> Respond to your emails, manual export requests, and account deletion requests.</li>
                     </ul>
 
-                    <h3>Analytics Data</h3>
+                    <h2>Recipe &amp; Photo Visibility and Sharing</h2>
+                    <p>Please understand how recipes and photos are currently stored and shared in Recipeez:</p>
                     <ul>
-                        <li><strong>App Improvement:</strong> Anonymous usage patterns help us enhance features</li>
-                        <li><strong>Bug Fixes:</strong> Crash reports help us identify and fix issues</li>
-                        <li><strong>Performance:</strong> Optimize app speed and reliability</li>
+                        <li><strong>Public Sharing &amp; Discovery:</strong> You can share recipes publicly via the recipe detail Share dialog, and public recipes may be listed in discovery. When another user copies a public recipe, their copy retains <code>originalRecipeId</code> and <code>originalAuthor</code> (the creator's user ID) for attribution. A copy made from a shared link can keep the original's visibility, including <code>PUBLIC</code>.</li>
+                        <li><strong>Current Recipe Visibility Default:</strong> On current app builds, manually created recipes can default to <code>PUBLIC</code> visibility even if the public toggle is turned off, whereas OCR-imported recipes are saved as <code>PRIVATE</code>. Under current Firestore security rules, any signed-in user (including anonymous accounts) can read recipes marked <code>PUBLIC</code> or <code>LINK_ONLY</code> (and entries in <code>public_recipes</code>). Updating the manual-creation default is tracked for a future app update.</li>
+                        <li><strong>Recipe Photos &amp; Links:</strong> Anyone with a recipe photo's download link can view that photo. In addition, the app's current Firebase Storage security rules allow any signed-in user (including anonymous accounts) to read recipe photos stored in <code>recipe_images/</code>.</li>
+                        <li><strong>Single-Recipe &amp; Shared-Recipe Deletion:</strong> Deleting an individual recipe removes your recipe document from Firestore, but does <strong>not</strong> automatically remove its shared copy from public/shared listings (<code>public_recipes</code>) and does not necessarily delete the underlying photo file from Cloud Storage immediately. Set a shared recipe back to <code>PRIVATE</code> before deleting it, or email <a href="mailto:markduenas@gmail.com">markduenas@gmail.com</a> to request removal of a lingering public copy or stored photo file.</li>
                     </ul>
 
-                    <h2>Your Data Rights</h2>
-
-                    <h3>Complete Ownership</h3>
+                    <h2>Third-Party Services &amp; Data Sharing</h2>
+                    <p>We do not sell your personal information or recipes. We share data only as follows:</p>
                     <ul>
-                        <li><strong>Full Rights:</strong> You retain complete ownership of all recipes and photos you add to Recipeez</li>
-                        <li><strong>Commercial Use:</strong> You may use your recipes commercially without restriction from us</li>
-                        <li><strong>Sharing:</strong> You control if and how you share your recipes</li>
-                    </ul>
-
-                    <h3>Data Export (Coming Soon)</h3>
-                    <ul>
-                        <li><strong>Full Export:</strong> Request a complete export of all your recipe data in JSON format</li>
-                        <li><strong>Photo Export:</strong> Download all your recipe photos in original quality</li>
-                        <li><strong>Portable Format:</strong> Export data in industry-standard formats for easy migration</li>
-                    </ul>
-
-                    <h3>Data Control</h3>
-                    <ul>
-                        <li><strong>Delete Recipes:</strong> Remove individual recipes and photos at any time</li>
-                        <li><strong>Account Deletion:</strong> Request complete account and data deletion</li>
-                        <li><strong>Data Portability:</strong> Move your recipes to another service when export is available</li>
+                        <li><strong>Google Firebase / Google Cloud:</strong> Provides authentication, Firestore database, Cloud Storage, Analytics, Crashlytics, Performance Monitoring, App Check, and Remote Config. Data may be processed in Google data centers globally. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a>, and <a href="https://cloud.google.com/security/compliance" target="_blank" rel="noopener noreferrer">Google Cloud Security &amp; Compliance</a> for Google's infrastructure documentation and certifications.</li>
+                        <li><strong>Apple &amp; Google App Stores:</strong> Process in-app purchases and optional Sign in with Apple / Google Sign-In when you choose to use them.</li>
+                        <li><strong>Publicly Shared Content:</strong> Recipes marked <code>PUBLIC</code> or <code>LINK_ONLY</code>, and photo links you share, can be viewed by others as described above.</li>
+                        <li><strong>Legal Requirements:</strong> We may disclose information if required by law or valid legal process.</li>
                     </ul>
 
                     <h2>Data Security</h2>
-
-                    <h3>Technical Safeguards</h3>
                     <ul>
-                        <li><strong>Encryption:</strong> All data transmitted using industry-standard TLS encryption</li>
-                        <li><strong>Firebase Security:</strong> Leveraging Google's enterprise-grade security infrastructure</li>
-                        <li><strong>Access Controls:</strong> Strict database rules ensure only you can access your recipes</li>
+                        <li><strong>Encryption:</strong> Data is transmitted using HTTPS/TLS encryption, and Google Cloud / Firebase encrypts stored data at rest under Google's standard infrastructure controls.</li>
+                        <li><strong>App &amp; Account Protection:</strong> Firebase Authentication and App Check help verify authorized requests and protect backend endpoints.</li>
+                        <li><strong>No Absolute Guarantee:</strong> No method of electronic storage or transmission is completely secure, so please avoid storing sensitive personal information inside recipe text or photos.</li>
                     </ul>
 
-                    <h3>Anonymous Authentication</h3>
+                    <h2>Data Retention &amp; Deletion</h2>
                     <ul>
-                        <li><strong>No Personal Data:</strong> Your account is tied to a device-generated anonymous ID</li>
-                        <li><strong>Privacy Protection:</strong> No way to link your recipes to your real identity</li>
-                        <li><strong>Secure Storage:</strong> Anonymous credentials protected by device security features</li>
+                        <li><strong>Active Accounts:</strong> Recipe and account data (whether anonymous or linked) is retained while your account remains active or until you request deletion.</li>
+                        <li><strong>Account Deletion by Email Request:</strong> In-app self-service account deletion is not yet available. To request permanent deletion of your account and associated data (including Firestore records and Storage photos), email <a href="mailto:markduenas@gmail.com">markduenas@gmail.com</a>. We process deletion requests within 30 days.</li>
+                        <li><strong>Individual &amp; Shared Recipe Deletion:</strong> You can delete individual recipes in the app at any time. Deleting a shared recipe does not automatically remove its copy from public/shared listings (<code>public_recipes</code>), and underlying Storage photo bytes may not be removed immediately. Set a shared recipe back to <code>PRIVATE</code> before deleting, or email <a href="mailto:markduenas@gmail.com">markduenas@gmail.com</a> to request removal of a lingering public copy or photo file.</li>
+                        <li><strong>Future Failure Reports:</strong> When enabled in a future update, uploaded optional diagnostics under <code>diagnostics/</code> are configured for automatic deletion after approximately 30 days, and the local on-device cache clears after approximately 7 days.</li>
                     </ul>
 
-                    <h2>Data Sharing</h2>
-
-                    <h3>What We Never Share</h3>
+                    <h2>Your Data Rights &amp; Export</h2>
                     <ul>
-                        <li><strong>Your Recipes:</strong> Never shared, sold, or used for any purpose other than app functionality</li>
-                        <li><strong>Your Photos:</strong> Remain private and accessible only to you</li>
-                        <li><strong>Personal Patterns:</strong> We don't analyze or monetize your cooking habits</li>
-                    </ul>
-
-                    <h3>Limited Sharing</h3>
-                    <ul>
-                        <li><strong>Service Providers:</strong> Firebase (Google) provides secure cloud infrastructure under strict data processing agreements</li>
-                        <li><strong>Legal Requirements:</strong> Only if required by valid legal process (extremely rare for anonymous data)</li>
-                    </ul>
-
-                    <h2>Data Retention</h2>
-
-                    <h3>Your Control</h3>
-                    <ul>
-                        <li><strong>Active Account:</strong> Data retained as long as you use the app</li>
-                        <li><strong>Account Deletion:</strong> All data permanently deleted within 30 days of account deletion request</li>
-                        <li><strong>Inactive Accounts:</strong> Anonymous accounts remain active indefinitely (no personal data to expire)</li>
+                        <li><strong>Ownership:</strong> You retain ownership of the recipes and photos you create or import into Recipeez.</li>
+                        <li><strong>Access, Correction &amp; Deletion:</strong> You may request access to, correction of, or deletion of personal data associated with your account by emailing <a href="mailto:markduenas@gmail.com">markduenas@gmail.com</a>.</li>
+                        <li><strong>California Resident Rights (CCPA):</strong> If you are a California resident, you have the right to know what personal information is collected, used, or disclosed; the right to request deletion of your personal information; the right to opt out of the sale of personal information (we do not sell personal information); and the right not to be discriminated against for exercising these rights.</li>
+                        <li><strong>Data Export (In Development):</strong> Automated one-click export is not yet available in the app. Until then, you can request a manual export of your recipe data by emailing <a href="mailto:markduenas@gmail.com">markduenas@gmail.com</a> (allow up to 30 days for manual requests).</li>
                     </ul>
 
                     <h2>Children's Privacy</h2>
-                    <ul>
-                        <li><strong>Age Requirement:</strong> Recipeez is designed for users 13 and older</li>
-                        <li><strong>No Child Data:</strong> We don't knowingly collect information from children under 13</li>
-                        <li><strong>Parental Control:</strong> Parents can help children delete accounts if accidentally created</li>
-                    </ul>
-
-                    <h2>International Data Transfers</h2>
-                    <ul>
-                        <li><strong>Firebase Infrastructure:</strong> Data may be processed in Google data centers globally</li>
-                        <li><strong>Security Standards:</strong> All transfers protected by Google's security certifications</li>
-                        <li><strong>Data Residency:</strong> You may request information about where your data is stored</li>
-                    </ul>
+                    <p>Recipeez is intended for users aged 13 and older. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through Recipeez, please contact <a href="mailto:markduenas@gmail.com">markduenas@gmail.com</a> so we can promptly delete it.</p>
 
                     <h2>Changes to This Policy</h2>
+                    <p>We may update this Privacy Policy from time to time to reflect changes in Recipeez, its services, or legal requirements. When we make updates, we will revise the "Last Updated" date at the top of this page and provide notice in the app or on our website for material changes.</p>
 
-                    <h3>Notification Process</h3>
+                    <h2>Technical Infrastructure Summary</h2>
                     <ul>
-                        <li><strong>Advance Notice:</strong> Material changes announced 30 days before taking effect</li>
-                        <li><strong>App Notifications:</strong> Important privacy updates shown in the app</li>
-                        <li><strong>User Rights:</strong> Changes never reduce your data ownership rights</li>
-                    </ul>
-
-                    <h2>Your Rights Summary</h2>
-
-                    <h3>Immediate Rights</h3>
-                    <ul>
-                        <li>✅ <strong>Own your recipes and photos completely</strong></li>
-                        <li>✅ <strong>Delete individual recipes anytime</strong></li>
-                        <li>✅ <strong>Request account deletion</strong></li>
-                        <li>✅ <strong>Private, anonymous usage</strong></li>
-                    </ul>
-
-                    <h3>Coming Soon</h3>
-                    <ul>
-                        <li>🔄 <strong>One-click data export</strong> (in development)</li>
-                        <li>🔄 <strong>Recipe sharing controls</strong> (planned feature)</li>
-                        <li>🔄 <strong>Advanced privacy settings</strong> (future update)</li>
+                        <li><strong>Database:</strong> Google Firebase Cloud Firestore</li>
+                        <li><strong>File Storage:</strong> Google Firebase Cloud Storage</li>
+                        <li><strong>Authentication:</strong> Firebase Anonymous Authentication, plus optional Google Sign-In and Sign in with Apple (iOS only)</li>
+                        <li><strong>Telemetry &amp; Operations:</strong> Firebase Analytics, Crashlytics, Performance Monitoring, App Check, and Remote Config</li>
+                        <li><strong>Payments:</strong> Google Play Billing (Android) and Apple App Store (iOS)</li>
+                        <li><strong>Provider Documentation:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a> and <a href="https://cloud.google.com/security/compliance" target="_blank" rel="noopener noreferrer">Google Cloud Compliance</a></li>
                     </ul>
 
                     <div class="contact-section">
                         <h3>Contact Us About Privacy</h3>
-                        <p><strong>Privacy Questions:</strong> <a href="mailto:privacy@recipeez.app">privacy@recipeez.app</a></p>
-                        <p><strong>General Support:</strong> <a href="mailto:support@recipeez.app">support@recipeez.app</a></p>
-                        <p><em>Response time: Within 7 business days</em></p>
+                        <p><strong>Privacy, Data Requests &amp; Support:</strong> <a href="mailto:markduenas@gmail.com">markduenas@gmail.com</a></p>
+                        <p>Include "Recipeez Privacy" or "Data Request" in the subject line. If you are requesting deletion or export, include any linked email address or your Recipeez user ID if available.</p>
+                        <p><em>Typical response time: Within 7 business days</em></p>
                     </div>
-
-                    <h2>Technical Details</h2>
-
-                    <h3>Data Storage Specifications</h3>
-                    <ul>
-                        <li><strong>Database:</strong> Google Firebase Firestore (encrypted at rest)</li>
-                        <li><strong>File Storage:</strong> Google Firebase Storage (encrypted in transit and at rest)</li>
-                        <li><strong>Authentication:</strong> Firebase Anonymous Authentication</li>
-                        <li><strong>Backup:</strong> Automated encrypted backups with 90-day retention</li>
-                    </ul>
-
-                    <h3>Security Certifications</h3>
-                    <ul>
-                        <li><strong>SOC 2 Type II:</strong> Google Cloud infrastructure certified</li>
-                        <li><strong>ISO 27001:</strong> International security management standard</li>
-                        <li><strong>GDPR Compliant:</strong> European privacy regulation compliance</li>
-                        <li><strong>CCPA Compliant:</strong> California Consumer Privacy Act compliance</li>
-                    </ul>
-
-                    <h2>Legal Foundation</h2>
-                    <p>This Privacy Policy is designed to comply with:</p>
-                    <ul>
-                        <li>California Consumer Privacy Act (CCPA)</li>
-                        <li>General Data Protection Regulation (GDPR)</li>
-                        <li>Children's Online Privacy Protection Act (COPPA)</li>
-                        <li>State privacy laws and regulations</li>
-                    </ul>
-
-                    <div style="background: var(--light-cream); padding: var(--spacing-lg); border-radius: var(--radius-lg); margin: var(--spacing-2xl) 0; text-align: center;">
-                        <p><strong>Remember:</strong> Your recipes are your creative work. We're just providing the secure, private space for you to store and organize them. You maintain complete ownership and control.</p>
-                    </div>
-
-                    <p><em>This policy reflects our commitment to protecting your privacy while giving you full control over your culinary creations. If you have questions or concerns, we're here to help.</em></p>
                 </div>
             </div>
         </section>
@@ -352,7 +289,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Recipeez</h3>
-                    <p>Your personal recipe collection, beautiful, private, and always with you.</p>
+                    <p>Your personal recipe collection, organized and always with you.</p>
                 </div>
                 <div class="footer-section">
                     <h3>Product</h3>
@@ -380,7 +317,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Recipeez. All rights reserved.</p>
+                <p>&copy; 2026 Recipeez. All rights reserved.</p>
             </div>
         </div>
     </footer>
